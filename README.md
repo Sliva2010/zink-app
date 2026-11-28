@@ -2,7 +2,18 @@
 
 > Персональный ИИ-репетитор на базе **GigaChat:Lite**. Строгий чёрно-белый минимализм, плавные премиум-анимации и 15+ продвинутых функций.
 
-[![Build APK](https://github.com/Sliva2010/ZINK/actions/workflows/build.yml/badge.svg)](https://github.com/Sliva2010/ZINK/actions/workflows/build.yml)
+[![Build APK](https://github.com/Sliva2010/zink-app/actions/workflows/build.yml/badge.svg)](https://github.com/Sliva2010/zink-app/actions/workflows/build.yml)
+[![RuStore](https://img.shields.io/badge/RuStore-%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-0077FF)](https://www.rustore.ru/catalog/app/io.github.sliva2010.zink)
+
+**Опубликовано в RuStore:** [Твой ИИ репетитор-ZINK](https://www.rustore.ru/catalog/app/io.github.sliva2010.zink) — прошло модерацию и проверку безопасности, Android 7+.
+
+<p align="center">
+  <img src="docs/screenshots/screen-2.png" width="19%" alt="Чат с ИИ-репетитором" />
+  <img src="docs/screenshots/screen-1.png" width="19%" alt="Карточки SRS" />
+  <img src="docs/screenshots/screen-3.png" width="19%" alt="Статистика и достижения" />
+  <img src="docs/screenshots/screen-4.png" width="19%" alt="Конспекты" />
+  <img src="docs/screenshots/screen-5.png" width="19%" alt="Онбординг: цель на день" />
+</p>
 
 ---
 
